@@ -1,6 +1,6 @@
 // get your own last.fm api key from https://www.last.fm/api/account/create
-const LASTFM_API_KEY = "d74f9fdb9c79a50ffac2ca0700892ca1"
-const username = "vojoh" // change username here
+const LASTFM_API_KEY = "4e13fba4aa6b576ff66113ec4dc392ae"
+const username = "pomolowww" // change username here
 const url = "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&format=json&api_key=" + LASTFM_API_KEY + "&limit=1&user=" + username
 
 // make API call
